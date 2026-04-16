@@ -123,3 +123,9 @@ helpers + 16 end-to-end via `assert_cmd`).
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/a-600-line-rust-log-rotator-or-what-logrotate-would-look-like-if-it-had-no-config-file-1jp9
+<!-- /sen-publish:links -->
